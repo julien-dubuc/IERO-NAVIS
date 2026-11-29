@@ -57,10 +57,9 @@ Reacting fast when an event lands in the middle of a quarter. Handing in documen
  
 Kalypso (simulation), HTML/CSS/JavaScript (website, hosted on GitHub Pages), Instagram, LinkedIn.
  
-## 👨‍💻 Author
+## 👨‍💻 Authors
  
-**Julien Dubuc**
-Engineering Student at SeaTech (Université de Toulon), SYSMER track.
+Engineering Students at SeaTech (Université de Toulon).
  
 ## 🙏 Acknowledgements
  
